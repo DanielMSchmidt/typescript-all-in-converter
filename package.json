@@ -29,7 +29,7 @@
     "@types/recursive-readdir": "^2.2.0",
     "@types/shelljs": "^0.8.5",
     "@types/yargs": "^13.0.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.0",
     "recursive-readdir": "^2.2.2",
     "replace-in-file": "^4.1.1",
     "shelljs": "^0.8.3",
